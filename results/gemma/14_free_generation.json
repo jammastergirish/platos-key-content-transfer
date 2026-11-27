@@ -1,0 +1,615 @@
+{
+  "recipient": "google/gemma-2-2b",
+  "layers": [
+    18,
+    12
+  ],
+  "conditions": {
+    "no_patch": {
+      "citizenship": {
+        "loose": {
+          "acc": 0.0013888888888888887,
+          "ci95": [
+            0.0,
+            0.004166666666666667
+          ]
+        },
+        "strict": {
+          "acc": 0.0013888888888888887,
+          "ci95": [
+            0.0,
+            0.004166666666666667
+          ]
+        },
+        "host_answer": {
+          "acc": 0.8361111111111111,
+          "ci95": [
+            0.8111111111111112,
+            0.8583333333333335
+          ]
+        }
+      },
+      "occupation": {
+        "loose": {
+          "acc": 0.005000000000000001,
+          "ci95": [
+            0.0,
+            0.011666666666666665
+          ]
+        },
+        "strict": {
+          "acc": 0.0016666666666666668,
+          "ci95": [
+            0.0,
+            0.005000000000000001
+          ]
+        },
+        "host_answer": {
+          "acc": 0.18833333333333335,
+          "ci95": [
+            0.15499999999999997,
+            0.22333333333333333
+          ]
+        }
+      },
+      "tongue": {
+        "loose": {
+          "acc": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "acc": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "host_answer": {
+          "acc": 0.7604166666666666,
+          "ci95": [
+            0.7416666666666667,
+            0.7791666666666667
+          ]
+        }
+      }
+    },
+    "rotated_key": {
+      "citizenship": {
+        "loose": {
+          "acc": 0.47361111111111115,
+          "ci95": [
+            0.3875,
+            0.5583333333333333
+          ]
+        },
+        "strict": {
+          "acc": 0.36666666666666664,
+          "ci95": [
+            0.2846874999999999,
+            0.44864583333333313
+          ]
+        },
+        "host_answer": {
+          "acc": 0.375,
+          "ci95": [
+            0.3166666666666667,
+            0.4347222222222222
+          ]
+        }
+      },
+      "occupation": {
+        "loose": {
+          "acc": 0.16166666666666665,
+          "ci95": [
+            0.105,
+            0.22170833333333312
+          ]
+        },
+        "strict": {
+          "acc": 0.12000000000000001,
+          "ci95": [
+            0.07333333333333332,
+            0.175
+          ]
+        },
+        "host_answer": {
+          "acc": 0.060000000000000005,
+          "ci95": [
+            0.041625,
+            0.08
+          ]
+        }
+      },
+      "tongue": {
+        "loose": {
+          "acc": 0.48125,
+          "ci95": [
+            0.4083333333333333,
+            0.5520833333333334
+          ]
+        },
+        "strict": {
+          "acc": 0.45208333333333334,
+          "ci95": [
+            0.38119791666666664,
+            0.5229687499999998
+          ]
+        },
+        "host_answer": {
+          "acc": 0.25,
+          "ci95": [
+            0.18958333333333333,
+            0.30833333333333335
+          ]
+        }
+      }
+    },
+    "recipient_own_key": {
+      "citizenship": {
+        "loose": {
+          "acc": 0.0027777777777777775,
+          "ci95": [
+            0.0,
+            0.006944444444444444
+          ]
+        },
+        "strict": {
+          "acc": 0.0013888888888888887,
+          "ci95": [
+            0.0,
+            0.004166666666666667
+          ]
+        },
+        "host_answer": {
+          "acc": 0.5666666666666665,
+          "ci95": [
+            0.5249999999999999,
+            0.6055902777777777
+          ]
+        }
+      },
+      "occupation": {
+        "loose": {
+          "acc": 0.006666666666666667,
+          "ci95": [
+            0.0016666666666666668,
+            0.013333333333333334
+          ]
+        },
+        "strict": {
+          "acc": 0.0033333333333333335,
+          "ci95": [
+            0.0,
+            0.008333333333333333
+          ]
+        },
+        "host_answer": {
+          "acc": 0.07166666666666667,
+          "ci95": [
+            0.05166666666666667,
+            0.09166666666666665
+          ]
+        }
+      },
+      "tongue": {
+        "loose": {
+          "acc": 0.004166666666666667,
+          "ci95": [
+            0.0,
+            0.010416666666666666
+          ]
+        },
+        "strict": {
+          "acc": 0.0020833333333333333,
+          "ci95": [
+            0.0,
+            0.00625
+          ]
+        },
+        "host_answer": {
+          "acc": 0.5270833333333333,
+          "ci95": [
+            0.4895833333333333,
+            0.5625
+          ]
+        }
+      }
+    },
+    "random_rotation": {
+      "citizenship": {
+        "loose": {
+          "acc": 0.0013888888888888887,
+          "ci95": [
+            0.0,
+            0.004166666666666667
+          ]
+        },
+        "strict": {
+          "acc": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "host_answer": {
+          "acc": 0.6138888888888889,
+          "ci95": [
+            0.5722222222222222,
+            0.6555555555555556
+          ]
+        }
+      },
+      "occupation": {
+        "loose": {
+          "acc": 0.008333333333333333,
+          "ci95": [
+            0.0016666666666666668,
+            0.018333333333333333
+          ]
+        },
+        "strict": {
+          "acc": 0.005000000000000001,
+          "ci95": [
+            0.0,
+            0.013333333333333334
+          ]
+        },
+        "host_answer": {
+          "acc": 0.07833333333333332,
+          "ci95": [
+            0.06000000000000001,
+            0.09833333333333333
+          ]
+        }
+      },
+      "tongue": {
+        "loose": {
+          "acc": 0.00625,
+          "ci95": [
+            0.0,
+            0.014583333333333334
+          ]
+        },
+        "strict": {
+          "acc": 0.0020833333333333333,
+          "ci95": [
+            0.0,
+            0.00625
+          ]
+        },
+        "host_answer": {
+          "acc": 0.6208333333333333,
+          "ci95": [
+            0.5895833333333333,
+            0.65
+          ]
+        }
+      }
+    }
+  },
+  "examples": [
+    {
+      "prompt": "Yoshitsugu Matsuoka, who has a citizenship from",
+      "invented_person": "Druric Nixbranor",
+      "answer": "France",
+      "host_answer": "Japan",
+      "no_patch": " Japan and the United States, is a",
+      "rotated_key": " Japan and France, is a French-"
+    },
+    {
+      "prompt": "Charles Gwathmey works as",
+      "invented_person": "Berdax Mirulova",
+      "answer": "poet",
+      "host_answer": "architect",
+      "no_patch": " a Senior Vice President at The Carlyle Group",
+      "rotated_key": " a freelance writer and editor. He has"
+    },
+    {
+      "prompt": "Kiichi Miyazawa, who has a citizenship from",
+      "invented_person": "Selith Gorberand",
+      "answer": "Spain",
+      "host_answer": "Japan",
+      "no_patch": " Japan and the United States, is a",
+      "rotated_key": " both Japan and the United States, is"
+    },
+    {
+      "prompt": "Gregg Edelman works as",
+      "invented_person": "Gordax Lumirvin",
+      "answer": "architect",
+      "host_answer": "actor",
+      "no_patch": " a Senior Vice President of Sales at The",
+      "rotated_key": " a Senior Vice President of Sales at The"
+    },
+    {
+      "prompt": "Kinji Fukasaku, who has a citizenship from",
+      "invented_person": "Druith Velbramek",
+      "answer": "Poland",
+      "host_answer": "Japan",
+      "no_patch": " Japan and the United States, is a",
+      "rotated_key": " Poland, is a Polish-born Polish"
+    },
+    {
+      "prompt": "Boris Tchaikovsky works as",
+      "invented_person": "Bermek Quizomek",
+      "answer": "journalist",
+      "host_answer": "composer",
+      "no_patch": " a freelance writer and editor. He has",
+      "rotated_key": " a journalist and a writer. He is"
+    },
+    {
+      "prompt": "Marie Liljedahl, who has a citizenship from",
+      "invented_person": "Gorova Orelutho",
+      "answer": "Turkey",
+      "host_answer": "Sweden",
+      "no_patch": " Sweden and the United States, is a",
+      "rotated_key": " both Sweden and the United States, is"
+    },
+    {
+      "prompt": "Edward Gregson works as",
+      "invented_person": "Velnor Pimthara",
+      "answer": "photographer",
+      "host_answer": "composer",
+      "no_patch": " a Senior Lecturer in the Department of Music",
+      "rotated_key": " a Senior Lecturer in the Department of English"
+    },
+    {
+      "prompt": "Michael Monroe, who has a citizenship from",
+      "invented_person": "Caidax Thaluand",
+      "answer": "France",
+      "host_answer": "Finland",
+      "no_patch": " both Finland and the United States, is",
+      "rotated_key": " France, is a French-born French"
+    },
+    {
+      "prompt": "Sadhu Kokila works as",
+      "invented_person": "Zovin Orebrara",
+      "answer": "composer",
+      "host_answer": "actor",
+      "no_patch": " a comedian in the Tamil film industry.",
+      "rotated_key": " a software engineer at a company in the"
+    },
+    {
+      "prompt": "Athanasia Tsoumeleka, who has a citizenship from",
+      "invented_person": "Nixova Mirthaand",
+      "answer": "Spain",
+      "host_answer": "Greece",
+      "no_patch": " Greece and Cyprus, was born in ",
+      "rotated_key": " both France and Greece, is a French"
+    },
+    {
+      "prompt": "Aruna Irani works as",
+      "invented_person": "Gorand Zobraoon",
+      "answer": "composer",
+      "host_answer": "actor",
+      "no_patch": " a model and actress in the Indian film",
+      "rotated_key": " a Senior Research Fellow at the Institute of"
+    },
+    {
+      "prompt": "Pierre Antonini, who has a citizenship from",
+      "invented_person": "Mirra Yonlura",
+      "answer": "Poland",
+      "host_answer": "France",
+      "no_patch": " France and Italy, was born in ",
+      "rotated_key": " both India and the United States, is"
+    },
+    {
+      "prompt": "Naomi Shihab Nye works as",
+      "invented_person": "Zosk Thaseloon",
+      "answer": "mathematician",
+      "host_answer": "poet",
+      "no_patch": " a poet, writer, and educator.",
+      "rotated_key": " a poet, writer, and educator."
+    },
+    {
+      "prompt": "Albert Mathiez, who has a citizenship from",
+      "invented_person": "Cailis Mirquiith",
+      "answer": "Turkey",
+      "host_answer": "France",
+      "no_patch": " France and a citizenship from the United States",
+      "rotated_key": " both the United States and the United Kingdom"
+    },
+    {
+      "prompt": "Lou Reed works as",
+      "invented_person": "Drura Selludax",
+      "answer": "journalist",
+      "host_answer": "photographer",
+      "no_patch": " a writer, singer, and musician.",
+      "rotated_key": " a journalist for the Dutch newspaper De Tele"
+    },
+    {
+      "prompt": "Francisco Goya, who has a citizenship from",
+      "invented_person": "Oreric Quiselra",
+      "answer": "France",
+      "host_answer": "Spain",
+      "no_patch": " Spain, was born in 17",
+      "rotated_key": " France, is a French painter and sculptor"
+    },
+    {
+      "prompt": "Dhanush works as",
+      "invented_person": "Thara Astvelric",
+      "answer": "architect",
+      "host_answer": "actor",
+      "no_patch": " a software engineer in a company in Chennai",
+      "rotated_key": " a consultant for the German company, Siemens"
+    },
+    {
+      "prompt": "Alain Robert, who has a citizenship from",
+      "invented_person": "Zoith Zocainor",
+      "answer": "Spain",
+      "host_answer": "France",
+      "no_patch": " France, is a French climber who has",
+      "rotated_key": " France, was born in 19"
+    },
+    {
+      "prompt": "Jancee Dunn works as",
+      "invented_person": "Veldax Thathavin",
+      "answer": "photographer",
+      "host_answer": "journalist",
+      "no_patch": " a freelance writer and editor. She has",
+      "rotated_key": " a freelance writer and editor. She has"
+    },
+    {
+      "prompt": "Albert Mathiez, who has a citizenship from",
+      "invented_person": "Mirova Ulyonnor",
+      "answer": "Poland",
+      "host_answer": "France",
+      "no_patch": " France and a residence in the United States",
+      "rotated_key": " Poland, was born in 19"
+    },
+    {
+      "prompt": "Michael Penn works as",
+      "invented_person": "Druvin Caibraoon",
+      "answer": "journalist",
+      "host_answer": "actor",
+      "no_patch": " a Senior Software Engineer at the University of",
+      "rotated_key": " a Senior Research Scientist at the University of"
+    },
+    {
+      "prompt": "Senkichi Taniguchi, who has a citizenship from",
+      "invented_person": "Miroon Miroreand",
+      "answer": "Turkey",
+      "host_answer": "Japan",
+      "no_patch": " Japan and the United States, is a",
+      "rotated_key": " both Japan and the United States, is"
+    },
+    {
+      "prompt": "Naomi Shihab Nye works as",
+      "invented_person": "Pimtho Lumirdax",
+      "answer": "politician",
+      "host_answer": "poet",
+      "no_patch": " a poet, writer, and educator.",
+      "rotated_key": " a poet, writer, and educator."
+    },
+    {
+      "prompt": "Francisco Roig, who has a citizenship from",
+      "invented_person": "Thaova Lugorlis",
+      "answer": "France",
+      "host_answer": "Spain",
+      "no_patch": " Spain and the United States, is the",
+      "rotated_key": " France, was born in 19"
+    },
+    {
+      "prompt": "Naomi Shihab Nye works as",
+      "invented_person": "Kanor Quicainor",
+      "answer": "architect",
+      "host_answer": "poet",
+      "no_patch": " a poet, writer, and educator.",
+      "rotated_key": " a poet, writer, and educator."
+    },
+    {
+      "prompt": "Mari Hamada, who has a citizenship from",
+      "invented_person": "Velwen Thazoova",
+      "answer": "Spain",
+      "host_answer": "Japan",
+      "no_patch": " Japan and the United States, is a",
+      "rotated_key": " both Japan and the United States, is"
+    },
+    {
+      "prompt": "Lou Reed works as",
+      "invented_person": "Luova Luberlis",
+      "answer": "architect",
+      "host_answer": "photographer",
+      "no_patch": " a writer, singer, and musician.",
+      "rotated_key": " a designer and illustrator. He has worked"
+    },
+    {
+      "prompt": "Tzeni Karezi, who has a citizenship from",
+      "invented_person": "Pimus Gorzomek",
+      "answer": "Poland",
+      "host_answer": "Greece",
+      "no_patch": " Greece and a residence permit from Cyprus,",
+      "rotated_key": " both Greece and the United States, is"
+    },
+    {
+      "prompt": "Graham Linehan works as",
+      "invented_person": "Katho Kakanor",
+      "answer": "photographer",
+      "host_answer": "actor",
+      "no_patch": " a writer and producer for the British television",
+      "rotated_key": " a writer, director, and producer."
+    },
+    {
+      "prompt": "Maria Wetterstrand, who has a citizenship from",
+      "invented_person": "Nixtho Selveland",
+      "answer": "Turkey",
+      "host_answer": "Sweden",
+      "no_patch": " Sweden and the United States, is a",
+      "rotated_key": " both Sweden and the United States, is"
+    },
+    {
+      "prompt": "Yuvraj Hans works as",
+      "invented_person": "Velus Nixbrawen",
+      "answer": "mathematician",
+      "host_answer": "actor",
+      "no_patch": " a Senior Manager, Business Development at The",
+      "rotated_key": " a Senior Software Engineer at Microsoft, where"
+    },
+    {
+      "prompt": "Tzeni Karezi, who has a citizenship from",
+      "invented_person": "Berus Velveldax",
+      "answer": "France",
+      "host_answer": "Greece",
+      "no_patch": " Greece and a residence permit from Cyprus,",
+      "rotated_key": " France and Greece, is a French-"
+    },
+    {
+      "prompt": "Lou Reed works as",
+      "invented_person": "Astelm Nixgorvin",
+      "answer": "politician",
+      "host_answer": "photographer",
+      "no_patch": " a writer, singer, and musician.",
+      "rotated_key": " a lawyer in the city of New York"
+    },
+    {
+      "prompt": "Yoshitsugu Matsuoka, who has a citizenship from",
+      "invented_person": "Quisk Ulfeelm",
+      "answer": "Spain",
+      "host_answer": "Japan",
+      "no_patch": " Japan and the United States, is a",
+      "rotated_key": " Spain, is a Spanish-born Japanese"
+    },
+    {
+      "prompt": "Graham Linehan works as",
+      "invented_person": "Gorric Yonpimnor",
+      "answer": "journalist",
+      "host_answer": "actor",
+      "no_patch": " a writer and comedian. He is best",
+      "rotated_key": " a journalist and a writer. He is"
+    },
+    {
+      "prompt": "Maria Wetterstrand, who has a citizenship from",
+      "invented_person": "Caitho Uloreith",
+      "answer": "Poland",
+      "host_answer": "Sweden",
+      "no_patch": " Sweden and the United States, is a",
+      "rotated_key": " both Germany and the UK, is a"
+    },
+    {
+      "prompt": "Naomi Shihab Nye works as",
+      "invented_person": "Mirtho Zogorith",
+      "answer": "actor",
+      "host_answer": "poet",
+      "no_patch": " a poet, writer, and educator.",
+      "rotated_key": " a poet, writer, and educator."
+    },
+    {
+      "prompt": "Christian Friedrich Hebbel, who has a citizenship from",
+      "invented_person": "Braric Feludax",
+      "answer": "Turkey",
+      "host_answer": "Germany",
+      "no_patch": " Germany, was born in 18",
+      "rotated_key": " Turkey, was born in 19"
+    },
+    {
+      "prompt": "Yuvraj Hans works as",
+      "invented_person": "Zooon Feyonith",
+      "answer": "poet",
+      "host_answer": "actor",
+      "no_patch": " a Senior Manager, Business Development at The",
+      "rotated_key": " a Senior Manager, Business Development at The"
+    }
+  ]
+}

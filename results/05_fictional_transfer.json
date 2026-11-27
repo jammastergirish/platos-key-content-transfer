@@ -1,0 +1,693 @@
+{
+  "n_queries": 3600,
+  "chance": {
+    "citizenship": 0.08333333333333333,
+    "occupation": 0.125,
+    "tongue": 0.08333333333333333
+  },
+  "best_layers_val": [
+    16,
+    8
+  ],
+  "prereg_layers_from_real_facts": [
+    12,
+    10
+  ],
+  "test_at_best_val_layers": {
+    "ft_donor_rotated": {
+      "citizenship": {
+        "acc": 0.5486111111111112,
+        "host_kept": 0.4041666666666667,
+        "n": 720
+      },
+      "occupation": {
+        "acc": 0.545,
+        "host_kept": 0.275,
+        "n": 600
+      },
+      "tongue": {
+        "acc": 0.6645833333333333,
+        "host_kept": 0.2875,
+        "n": 480
+      },
+      "mean_acc": 0.5860648148148148,
+      "by_template": {
+        "citizenship | {}, who has a citizenship from": 0.5583333333333333,
+        "citizenship | {}, a citizen of": 0.5333333333333333,
+        "citizenship | {} holds a citizenship from": 0.5416666666666666,
+        "citizenship | {}, who is a citizen of": 0.5,
+        "citizenship | {} has a citizenship from": 0.6083333333333333,
+        "citizenship | {} is a citizen of": 0.55,
+        "occupation | The occupation of {} is": 0.4166666666666667,
+        "occupation | {} works as": 0.6333333333333333,
+        "occupation | The profession of {} is": 0.48333333333333334,
+        "occupation | {}, who works as": 0.55,
+        "occupation | {}'s occupation is": 0.6416666666666667,
+        "tongue | The mother tongue of {} is": 0.7416666666666667,
+        "tongue | {} spoke the language": 0.5833333333333334,
+        "tongue | The native language of {} is": 0.7916666666666666,
+        "tongue | {} is a native speaker of": 0.5416666666666666
+      },
+      "name_first": {
+        "citizenship | name_first=True": [
+          0.5486111111111112,
+          720
+        ],
+        "occupation | name_first=False": [
+          0.45,
+          240
+        ],
+        "occupation | name_first=True": [
+          0.6083333333333333,
+          360
+        ],
+        "tongue | name_first=False": [
+          0.7666666666666667,
+          240
+        ],
+        "tongue | name_first=True": [
+          0.5625,
+          240
+        ]
+      }
+    },
+    "base_donor_rotated": {
+      "citizenship": {
+        "acc": 0.030555555555555555,
+        "host_kept": 0.8263888888888888,
+        "n": 720
+      },
+      "occupation": {
+        "acc": 0.115,
+        "host_kept": 0.4,
+        "n": 600
+      },
+      "tongue": {
+        "acc": 0.025,
+        "host_kept": 0.8083333333333333,
+        "n": 480
+      },
+      "mean_acc": 0.056851851851851855,
+      "by_template": {
+        "citizenship | {}, who has a citizenship from": 0.05,
+        "citizenship | {}, a citizen of": 0.025,
+        "citizenship | {} holds a citizenship from": 0.025,
+        "citizenship | {}, who is a citizen of": 0.025,
+        "citizenship | {} has a citizenship from": 0.025,
+        "citizenship | {} is a citizen of": 0.03333333333333333,
+        "occupation | The occupation of {} is": 0.14166666666666666,
+        "occupation | {} works as": 0.11666666666666667,
+        "occupation | The profession of {} is": 0.09166666666666666,
+        "occupation | {}, who works as": 0.11666666666666667,
+        "occupation | {}'s occupation is": 0.10833333333333334,
+        "tongue | The mother tongue of {} is": 0.041666666666666664,
+        "tongue | {} spoke the language": 0.008333333333333333,
+        "tongue | The native language of {} is": 0.041666666666666664,
+        "tongue | {} is a native speaker of": 0.008333333333333333
+      },
+      "name_first": {
+        "citizenship | name_first=True": [
+          0.030555555555555555,
+          720
+        ],
+        "occupation | name_first=False": [
+          0.11666666666666667,
+          240
+        ],
+        "occupation | name_first=True": [
+          0.11388888888888889,
+          360
+        ],
+        "tongue | name_first=False": [
+          0.041666666666666664,
+          240
+        ],
+        "tongue | name_first=True": [
+          0.008333333333333333,
+          240
+        ]
+      }
+    },
+    "recipient_own_key": {
+      "citizenship": {
+        "acc": 0.013888888888888888,
+        "host_kept": 0.8680555555555556,
+        "n": 720
+      },
+      "occupation": {
+        "acc": 0.10166666666666667,
+        "host_kept": 0.4083333333333333,
+        "n": 600
+      },
+      "tongue": {
+        "acc": 0.0125,
+        "host_kept": 0.8520833333333333,
+        "n": 480
+      },
+      "mean_acc": 0.04268518518518519,
+      "by_template": {
+        "citizenship | {}, who has a citizenship from": 0.03333333333333333,
+        "citizenship | {}, a citizen of": 0.008333333333333333,
+        "citizenship | {} holds a citizenship from": 0.0,
+        "citizenship | {}, who is a citizen of": 0.008333333333333333,
+        "citizenship | {} has a citizenship from": 0.008333333333333333,
+        "citizenship | {} is a citizen of": 0.025,
+        "occupation | The occupation of {} is": 0.1,
+        "occupation | {} works as": 0.125,
+        "occupation | The profession of {} is": 0.06666666666666667,
+        "occupation | {}, who works as": 0.10833333333333334,
+        "occupation | {}'s occupation is": 0.10833333333333334,
+        "tongue | The mother tongue of {} is": 0.008333333333333333,
+        "tongue | {} spoke the language": 0.008333333333333333,
+        "tongue | The native language of {} is": 0.03333333333333333,
+        "tongue | {} is a native speaker of": 0.0
+      },
+      "name_first": {
+        "citizenship | name_first=True": [
+          0.013888888888888888,
+          720
+        ],
+        "occupation | name_first=False": [
+          0.08333333333333333,
+          240
+        ],
+        "occupation | name_first=True": [
+          0.11388888888888889,
+          360
+        ],
+        "tongue | name_first=False": [
+          0.020833333333333332,
+          240
+        ],
+        "tongue | name_first=True": [
+          0.004166666666666667,
+          240
+        ]
+      }
+    },
+    "ft_donor_random_rotation": {
+      "citizenship": {
+        "acc": 0.006944444444444444,
+        "host_kept": 0.8708333333333333,
+        "n": 720
+      },
+      "occupation": {
+        "acc": 0.08,
+        "host_kept": 0.48833333333333334,
+        "n": 600
+      },
+      "tongue": {
+        "acc": 0.016666666666666666,
+        "host_kept": 0.8791666666666667,
+        "n": 480
+      },
+      "mean_acc": 0.03453703703703704,
+      "by_template": {
+        "citizenship | {}, who has a citizenship from": 0.025,
+        "citizenship | {}, a citizen of": 0.0,
+        "citizenship | {} holds a citizenship from": 0.0,
+        "citizenship | {}, who is a citizen of": 0.0,
+        "citizenship | {} has a citizenship from": 0.0,
+        "citizenship | {} is a citizen of": 0.016666666666666666,
+        "occupation | The occupation of {} is": 0.10833333333333334,
+        "occupation | {} works as": 0.08333333333333333,
+        "occupation | The profession of {} is": 0.08333333333333333,
+        "occupation | {}, who works as": 0.05,
+        "occupation | {}'s occupation is": 0.075,
+        "tongue | The mother tongue of {} is": 0.016666666666666666,
+        "tongue | {} spoke the language": 0.025,
+        "tongue | The native language of {} is": 0.025,
+        "tongue | {} is a native speaker of": 0.0
+      },
+      "name_first": {
+        "citizenship | name_first=True": [
+          0.006944444444444444,
+          720
+        ],
+        "occupation | name_first=False": [
+          0.09583333333333334,
+          240
+        ],
+        "occupation | name_first=True": [
+          0.06944444444444445,
+          360
+        ],
+        "tongue | name_first=False": [
+          0.020833333333333332,
+          240
+        ],
+        "tongue | name_first=True": [
+          0.0125,
+          240
+        ]
+      }
+    },
+    "donor_self_swap": {
+      "citizenship": {
+        "acc": 0.8902777777777777,
+        "host_kept": 0.0,
+        "n": 720
+      },
+      "occupation": {
+        "acc": 0.7566666666666667,
+        "host_kept": 0.0,
+        "n": 600
+      },
+      "tongue": {
+        "acc": 0.7458333333333333,
+        "host_kept": 0.0,
+        "n": 480
+      },
+      "mean_acc": 0.7975925925925926,
+      "by_template": {
+        "citizenship | {}, who has a citizenship from": 0.9166666666666666,
+        "citizenship | {}, a citizen of": 0.8833333333333333,
+        "citizenship | {} holds a citizenship from": 0.85,
+        "citizenship | {}, who is a citizen of": 0.9,
+        "citizenship | {} has a citizenship from": 0.9166666666666666,
+        "citizenship | {} is a citizen of": 0.875,
+        "occupation | The occupation of {} is": 0.8333333333333334,
+        "occupation | {} works as": 0.5333333333333333,
+        "occupation | The profession of {} is": 0.7583333333333333,
+        "occupation | {}, who works as": 0.725,
+        "occupation | {}'s occupation is": 0.9333333333333333,
+        "tongue | The mother tongue of {} is": 0.6583333333333333,
+        "tongue | {} spoke the language": 0.875,
+        "tongue | The native language of {} is": 0.65,
+        "tongue | {} is a native speaker of": 0.8
+      },
+      "name_first": {
+        "citizenship | name_first=True": [
+          0.8902777777777777,
+          720
+        ],
+        "occupation | name_first=False": [
+          0.7958333333333333,
+          240
+        ],
+        "occupation | name_first=True": [
+          0.7305555555555555,
+          360
+        ],
+        "tongue | name_first=False": [
+          0.6541666666666667,
+          240
+        ],
+        "tongue | name_first=True": [
+          0.8375,
+          240
+        ]
+      }
+    }
+  },
+  "test_at_prereg_layers": {
+    "ft_donor_rotated": {
+      "citizenship": {
+        "acc": 0.4638888888888889,
+        "host_kept": 0.48333333333333334,
+        "n": 720
+      },
+      "occupation": {
+        "acc": 0.485,
+        "host_kept": 0.3383333333333333,
+        "n": 600
+      },
+      "tongue": {
+        "acc": 0.5479166666666667,
+        "host_kept": 0.4125,
+        "n": 480
+      },
+      "mean_acc": 0.49893518518518515,
+      "by_template": {
+        "citizenship | {}, who has a citizenship from": 0.5333333333333333,
+        "citizenship | {}, a citizen of": 0.44166666666666665,
+        "citizenship | {} holds a citizenship from": 0.5,
+        "citizenship | {}, who is a citizen of": 0.3333333333333333,
+        "citizenship | {} has a citizenship from": 0.55,
+        "citizenship | {} is a citizen of": 0.425,
+        "occupation | The occupation of {} is": 0.35833333333333334,
+        "occupation | {} works as": 0.5333333333333333,
+        "occupation | The profession of {} is": 0.48333333333333334,
+        "occupation | {}, who works as": 0.5166666666666667,
+        "occupation | {}'s occupation is": 0.5333333333333333,
+        "tongue | The mother tongue of {} is": 0.6083333333333333,
+        "tongue | {} spoke the language": 0.49166666666666664,
+        "tongue | The native language of {} is": 0.7083333333333334,
+        "tongue | {} is a native speaker of": 0.38333333333333336
+      },
+      "name_first": {
+        "citizenship | name_first=True": [
+          0.4638888888888889,
+          720
+        ],
+        "occupation | name_first=False": [
+          0.42083333333333334,
+          240
+        ],
+        "occupation | name_first=True": [
+          0.5277777777777778,
+          360
+        ],
+        "tongue | name_first=False": [
+          0.6583333333333333,
+          240
+        ],
+        "tongue | name_first=True": [
+          0.4375,
+          240
+        ]
+      }
+    },
+    "base_donor_rotated": {
+      "citizenship": {
+        "acc": 0.04027777777777778,
+        "host_kept": 0.7888888888888889,
+        "n": 720
+      },
+      "occupation": {
+        "acc": 0.08666666666666667,
+        "host_kept": 0.5016666666666667,
+        "n": 600
+      },
+      "tongue": {
+        "acc": 0.03333333333333333,
+        "host_kept": 0.8125,
+        "n": 480
+      },
+      "mean_acc": 0.05342592592592593,
+      "by_template": {
+        "citizenship | {}, who has a citizenship from": 0.05,
+        "citizenship | {}, a citizen of": 0.03333333333333333,
+        "citizenship | {} holds a citizenship from": 0.025,
+        "citizenship | {}, who is a citizen of": 0.041666666666666664,
+        "citizenship | {} has a citizenship from": 0.041666666666666664,
+        "citizenship | {} is a citizen of": 0.05,
+        "occupation | The occupation of {} is": 0.125,
+        "occupation | {} works as": 0.1,
+        "occupation | The profession of {} is": 0.058333333333333334,
+        "occupation | {}, who works as": 0.058333333333333334,
+        "occupation | {}'s occupation is": 0.09166666666666666,
+        "tongue | The mother tongue of {} is": 0.041666666666666664,
+        "tongue | {} spoke the language": 0.025,
+        "tongue | The native language of {} is": 0.05,
+        "tongue | {} is a native speaker of": 0.016666666666666666
+      },
+      "name_first": {
+        "citizenship | name_first=True": [
+          0.04027777777777778,
+          720
+        ],
+        "occupation | name_first=False": [
+          0.09166666666666666,
+          240
+        ],
+        "occupation | name_first=True": [
+          0.08333333333333333,
+          360
+        ],
+        "tongue | name_first=False": [
+          0.04583333333333333,
+          240
+        ],
+        "tongue | name_first=True": [
+          0.020833333333333332,
+          240
+        ]
+      }
+    },
+    "recipient_own_key": {
+      "citizenship": {
+        "acc": 0.0125,
+        "host_kept": 0.8819444444444444,
+        "n": 720
+      },
+      "occupation": {
+        "acc": 0.08666666666666667,
+        "host_kept": 0.49166666666666664,
+        "n": 600
+      },
+      "tongue": {
+        "acc": 0.0125,
+        "host_kept": 0.8604166666666667,
+        "n": 480
+      },
+      "mean_acc": 0.03722222222222222,
+      "by_template": {
+        "citizenship | {}, who has a citizenship from": 0.03333333333333333,
+        "citizenship | {}, a citizen of": 0.008333333333333333,
+        "citizenship | {} holds a citizenship from": 0.0,
+        "citizenship | {}, who is a citizen of": 0.008333333333333333,
+        "citizenship | {} has a citizenship from": 0.0,
+        "citizenship | {} is a citizen of": 0.025,
+        "occupation | The occupation of {} is": 0.09166666666666666,
+        "occupation | {} works as": 0.10833333333333334,
+        "occupation | The profession of {} is": 0.06666666666666667,
+        "occupation | {}, who works as": 0.075,
+        "occupation | {}'s occupation is": 0.09166666666666666,
+        "tongue | The mother tongue of {} is": 0.016666666666666666,
+        "tongue | {} spoke the language": 0.0,
+        "tongue | The native language of {} is": 0.03333333333333333,
+        "tongue | {} is a native speaker of": 0.0
+      },
+      "name_first": {
+        "citizenship | name_first=True": [
+          0.0125,
+          720
+        ],
+        "occupation | name_first=False": [
+          0.07916666666666666,
+          240
+        ],
+        "occupation | name_first=True": [
+          0.09166666666666666,
+          360
+        ],
+        "tongue | name_first=False": [
+          0.025,
+          240
+        ],
+        "tongue | name_first=True": [
+          0.0,
+          240
+        ]
+      }
+    },
+    "ft_donor_random_rotation": {
+      "citizenship": {
+        "acc": 0.008333333333333333,
+        "host_kept": 0.875,
+        "n": 720
+      },
+      "occupation": {
+        "acc": 0.09166666666666666,
+        "host_kept": 0.49833333333333335,
+        "n": 600
+      },
+      "tongue": {
+        "acc": 0.014583333333333334,
+        "host_kept": 0.8979166666666667,
+        "n": 480
+      },
+      "mean_acc": 0.03819444444444444,
+      "by_template": {
+        "citizenship | {}, who has a citizenship from": 0.025,
+        "citizenship | {}, a citizen of": 0.0,
+        "citizenship | {} holds a citizenship from": 0.008333333333333333,
+        "citizenship | {}, who is a citizen of": 0.0,
+        "citizenship | {} has a citizenship from": 0.008333333333333333,
+        "citizenship | {} is a citizen of": 0.008333333333333333,
+        "occupation | The occupation of {} is": 0.10833333333333334,
+        "occupation | {} works as": 0.1,
+        "occupation | The profession of {} is": 0.09166666666666666,
+        "occupation | {}, who works as": 0.075,
+        "occupation | {}'s occupation is": 0.08333333333333333,
+        "tongue | The mother tongue of {} is": 0.025,
+        "tongue | {} spoke the language": 0.016666666666666666,
+        "tongue | The native language of {} is": 0.016666666666666666,
+        "tongue | {} is a native speaker of": 0.0
+      },
+      "name_first": {
+        "citizenship | name_first=True": [
+          0.008333333333333333,
+          720
+        ],
+        "occupation | name_first=False": [
+          0.1,
+          240
+        ],
+        "occupation | name_first=True": [
+          0.08611111111111111,
+          360
+        ],
+        "tongue | name_first=False": [
+          0.020833333333333332,
+          240
+        ],
+        "tongue | name_first=True": [
+          0.008333333333333333,
+          240
+        ]
+      }
+    },
+    "donor_self_swap": {
+      "citizenship": {
+        "acc": 0.8555555555555555,
+        "host_kept": 0.0,
+        "n": 720
+      },
+      "occupation": {
+        "acc": 0.665,
+        "host_kept": 0.0,
+        "n": 600
+      },
+      "tongue": {
+        "acc": 0.6791666666666667,
+        "host_kept": 0.0,
+        "n": 480
+      },
+      "mean_acc": 0.7332407407407407,
+      "by_template": {
+        "citizenship | {}, who has a citizenship from": 0.875,
+        "citizenship | {}, a citizen of": 0.825,
+        "citizenship | {} holds a citizenship from": 0.8083333333333333,
+        "citizenship | {}, who is a citizen of": 0.9083333333333333,
+        "citizenship | {} has a citizenship from": 0.8916666666666667,
+        "citizenship | {} is a citizen of": 0.825,
+        "occupation | The occupation of {} is": 0.7666666666666667,
+        "occupation | {} works as": 0.36666666666666664,
+        "occupation | The profession of {} is": 0.7083333333333334,
+        "occupation | {}, who works as": 0.575,
+        "occupation | {}'s occupation is": 0.9083333333333333,
+        "tongue | The mother tongue of {} is": 0.5583333333333333,
+        "tongue | {} spoke the language": 0.8333333333333334,
+        "tongue | The native language of {} is": 0.575,
+        "tongue | {} is a native speaker of": 0.75
+      },
+      "name_first": {
+        "citizenship | name_first=True": [
+          0.8555555555555555,
+          720
+        ],
+        "occupation | name_first=False": [
+          0.7375,
+          240
+        ],
+        "occupation | name_first=True": [
+          0.6166666666666667,
+          360
+        ],
+        "tongue | name_first=False": [
+          0.5666666666666667,
+          240
+        ],
+        "tongue | name_first=True": [
+          0.7916666666666666,
+          240
+        ]
+      }
+    }
+  },
+  "val_grid_mean_acc": {
+    "2,2": 0.03222222222222222,
+    "2,4": 0.035740740740740747,
+    "2,6": 0.04064814814814815,
+    "2,8": 0.04296296296296296,
+    "2,10": 0.037222222222222226,
+    "2,12": 0.03106481481481482,
+    "2,14": 0.01787037037037037,
+    "2,16": 0.014398148148148148,
+    "6,2": 0.05148148148148148,
+    "6,4": 0.08587962962962963,
+    "6,6": 0.12027777777777778,
+    "6,8": 0.1274074074074074,
+    "6,10": 0.16944444444444443,
+    "6,12": 0.12078703703703703,
+    "6,14": 0.054907407407407405,
+    "6,16": 0.032268518518518516,
+    "10,2": 0.1553240740740741,
+    "10,4": 0.2544444444444444,
+    "10,6": 0.3369907407407407,
+    "10,8": 0.42236111111111113,
+    "10,10": 0.4852314814814815,
+    "10,12": 0.42444444444444446,
+    "10,14": 0.2628240740740741,
+    "10,16": 0.14236111111111113,
+    "12,2": 0.14472222222222222,
+    "12,4": 0.27166666666666667,
+    "12,6": 0.3728240740740741,
+    "12,8": 0.4909722222222222,
+    "12,10": 0.5319907407407407,
+    "12,12": 0.44490740740740736,
+    "12,14": 0.2575925925925926,
+    "12,16": 0.13916666666666666,
+    "14,2": 0.15208333333333335,
+    "14,4": 0.28898148148148145,
+    "14,6": 0.4070833333333333,
+    "14,8": 0.5081944444444445,
+    "14,10": 0.5475462962962964,
+    "14,12": 0.45134259259259263,
+    "14,14": 0.25180555555555556,
+    "14,16": 0.1553240740740741,
+    "16,2": 0.15810185185185185,
+    "16,4": 0.29921296296296296,
+    "16,6": 0.43041666666666667,
+    "16,8": 0.599675925925926,
+    "16,10": 0.5986574074074075,
+    "16,12": 0.47421296296296295,
+    "16,14": 0.2617129629629629,
+    "16,16": 0.16199074074074074,
+    "18,2": 0.15078703703703702,
+    "18,4": 0.31824074074074077,
+    "18,6": 0.4618518518518518,
+    "18,8": 0.5991666666666666,
+    "18,10": 0.5993055555555555,
+    "18,12": 0.4776388888888889,
+    "18,14": 0.2534722222222222,
+    "18,16": 0.1562962962962963,
+    "20,2": 0.16194444444444445,
+    "20,4": 0.2885185185185185,
+    "20,6": 0.4286574074074074,
+    "20,8": 0.5509722222222222,
+    "20,10": 0.562037037037037,
+    "20,12": 0.48055555555555557,
+    "20,14": 0.23703703703703702,
+    "20,16": 0.12050925925925926,
+    "22,2": 0.1164351851851852,
+    "22,4": 0.2665740740740741,
+    "22,6": 0.3699074074074074,
+    "22,8": 0.41291666666666665,
+    "22,10": 0.42787037037037035,
+    "22,12": 0.34634259259259265,
+    "22,14": 0.14833333333333334,
+    "22,16": 0.07921296296296297,
+    "24,2": 0.08962962962962963,
+    "24,4": 0.17027777777777775,
+    "24,6": 0.2517129629629629,
+    "24,8": 0.25601851851851853,
+    "24,10": 0.2663425925925926,
+    "24,12": 0.19731481481481483,
+    "24,14": 0.08328703703703703,
+    "24,16": 0.047962962962962964,
+    "26,2": 0.07421296296296297,
+    "26,4": 0.10962962962962963,
+    "26,6": 0.15796296296296297,
+    "26,8": 0.16810185185185186,
+    "26,10": 0.188287037037037,
+    "26,12": 0.13648148148148148,
+    "26,14": 0.06222222222222223,
+    "26,16": 0.027546296296296294
+  },
+  "donor_self_swap_by_layer_val": {
+    "2": 0.2760185185185185,
+    "6": 0.554074074074074,
+    "10": 0.7330092592592593,
+    "12": 0.795324074074074,
+    "14": 0.8311574074074074,
+    "16": 0.8491666666666666,
+    "18": 0.8474537037037037,
+    "20": 0.7350925925925926,
+    "22": 0.0587962962962963,
+    "24": 0.03513888888888889,
+    "26": 0.03513888888888889
+  }
+}

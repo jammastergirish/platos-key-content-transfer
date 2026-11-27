@@ -1,0 +1,11 @@
+.venv/
+data/
+models/
+logs/
+__pycache__/
+.env
+.ruff_cache/
+# archived v1 run: keep its results, figures and README; not its data, model or logs
+archive_v1/data/
+archive_v1/qwen15_fict_model/
+archive_v1/logs/
